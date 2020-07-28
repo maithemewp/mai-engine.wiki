@@ -1,5 +1,9 @@
 ## Gulp tasks
 
+### Build
+
+Compiles CSS, JS, language files and optimizes images.
+
 ### Create
 
 Flags:
